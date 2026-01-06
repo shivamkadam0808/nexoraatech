@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Ensuring MUI and Tailwind play nice together */
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900;
+  }
+}
